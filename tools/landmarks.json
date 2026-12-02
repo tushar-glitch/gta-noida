@@ -1,0 +1,19 @@
+[
+  {"n": "I-Thum Tower B", "lat": 28.62643, "lon": 77.3725, "floors": 12, "style": "glass"},
+  {"n": "I-Thum Tower", "lat": 28.62728, "lon": 77.3725, "floors": 12, "style": "glass"},
+  {"n": "The I-Thum", "lat": 28.62618, "lon": 77.37251, "floors": 12, "style": "glass"},
+  {"n": "The Corenthum", "lat": 28.6262, "lon": 77.37367, "style": "glass"},
+  {"n": "The Iconic Corenthum", "lat": 28.62689, "lon": 77.37334, "style": "glass"},
+  {"n": "Ofis Square", "lat": 28.6275, "lon": 77.37347, "style": "glass"},
+  {"n": "Highway Towers", "lat": 28.62845, "lon": 77.37391, "style": "glass"},
+  {"n": "Assotech Business Cresterra", "lat": 28.63215, "lon": 77.3743, "style": "glass"},
+  {"n": "HCL Tower", "lat": 28.62321, "lon": 77.37064, "style": "glass"},
+  {"n": "Noida One", "lat": 28.62168, "lon": 77.37148, "style": "glass"},
+  {"n": "Okaya Tower", "lat": 28.62237, "lon": 77.36125, "style": "glass"},
+  {"n": "Candor TechSpace", "lat": 28.621, "lon": 77.35547, "style": "glass"},
+  {"n": "Stellar IT Park", "lat": 28.61301, "lon": 77.36262, "style": "glass"},
+  {"n": "Logix Cyber Park", "lat": 28.6126, "lon": 77.3657, "style": "glass"},
+  {"n": "Bhutani Cyber Park", "lat": 28.61232, "lon": 77.36602, "style": "glass"},
+  {"n": "World Trade Tower", "lat": 28.61249, "lon": 77.37235, "style": "glass"},
+  {"n": "Discovery Tower", "lat": 28.62834, "lon": 77.36941, "style": "glass"}
+]

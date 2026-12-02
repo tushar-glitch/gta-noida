@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Noida Sector 62</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font-family: 'Segoe UI', system-ui, sans-serif; }
+    #game { width: 100%; height: 100%; display: block; outline: none; }
+    #hud > *, #loading, #overlay { position: fixed; pointer-events: none; color: #fff; text-shadow: 0 2px 4px #000c; }
+    #cash { top: 18px; right: 24px; font-size: 30px; font-weight: 700; color: #7dff8f; }
+    #objective { top: 18px; left: 24px; max-width: 420px; font-size: 18px; background: #0007; padding: 8px 12px; border-radius: 6px; }
+    #objective:empty { display: none; }
+    #stars { top: 58px; right: 24px; font-size: 28px; color: #fff; letter-spacing: 2px; display: none; }
+    #stars.flash { animation: flash .5s steps(2) infinite; }
+    @keyframes flash { 50% { opacity: .25; } }
+    #timer { top: 100px; right: 24px; font-size: 28px; font-weight: 700; }
+    #timer.low { color: #ff5555; }
+    #big { top: 26%; width: 100%; text-align: center; font-size: 54px; font-weight: 900; letter-spacing: 2px; color: #ffd21f;
+           white-space: pre-line; opacity: 0; transition: opacity .4s; }
+    #sub { bottom: 120px; width: 100%; text-align: center; font-size: 20px; opacity: 0; transition: opacity .4s; }
+    #prompt { bottom: 70px; width: 100%; text-align: center; font-size: 18px; }
+    #minimap { bottom: 20px; left: 20px; width: 200px; height: 200px; border-radius: 50%; border: 3px solid #fffa; box-shadow: 0 2px 10px #000a; }
+    #speed { bottom: 26px; right: 24px; font-size: 34px; font-weight: 700; }
+    #credit { bottom: 4px; right: 8px; font-size: 11px; opacity: .8; pointer-events: auto !important; }
+    #credit a { color: #fff; }
+    #loading { inset: 0; display: flex; align-items: center; justify-content: center; font-size: 24px; background: #111; }
+    #overlay { inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; background: #000a;
+               pointer-events: auto !important; cursor: pointer; }
+    #overlay h1 { font-size: 64px; margin: 0; color: #ffd21f; letter-spacing: 4px; }
+    #overlay .keys { margin-top: 24px; line-height: 1.8; text-align: center; opacity: .9; }
+    kbd { background: #fff2; border: 1px solid #fff5; border-radius: 4px; padding: 1px 6px; }
+  </style>
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="hud">
+    <div id="cash"></div>
+    <div id="objective"></div>
+    <div id="stars"></div>
+    <div id="timer"></div>
+    <div id="big"></div>
+    <div id="sub"></div>
+    <div id="prompt"></div>
+    <canvas id="minimap" width="200" height="200"></canvas>
+    <div id="speed"></div>
+    <div id="credit">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap contributors</a></div>
+  </div>
+  <div id="overlay">
+    <h1>SECTOR 62</h1>
+    <p>Click to play</p>
+    <div class="keys">
+      <kbd>W A S D</kbd> move / drive &nbsp; <kbd>Mouse</kbd> look &nbsp; <kbd>Shift</kbd> sprint<br />
+      <kbd>Space</kbd> jump / handbrake &nbsp; <kbd>E</kbd> enter / exit car &nbsp; <kbd>Esc</kbd> pause
+    </div>
+  </div>
+  <div id="loading">Building Sector 62…</div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

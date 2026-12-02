@@ -1,0 +1,26 @@
+{
+  "name": "noida-62",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "map": "python tools/build_map.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@babylonjs/core": "^9.38.1",
+    "@babylonjs/loaders": "^9.38.1",
+    "earcut": "^3.2.4"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "fbx2gltf": "^0.9.7-p1",
+    "vite": "^8.4.1"
+  }
+}
