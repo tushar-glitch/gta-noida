@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><body style="margin:0"><canvas id="c" style="width:100vw;height:100vh"></canvas>
+<script type="module">
+import { Engine, Scene, ArcRotateCamera, Vector3, HemisphericLight, DirectionalLight, Color4, LoadAssetContainerAsync } from '@babylonjs/core';
+import '@babylonjs/loaders/glTF';
+const e = new Engine(document.getElementById('c'), true), s = new Scene(e); s.clearColor = new Color4(.75,.8,.86,1);
+s.createDefaultEnvironment({ createSkybox: false, createGround: true, groundSize: 12 });
+new HemisphericLight('h', new Vector3(0,1,0), s); const d = new DirectionalLight('d', new Vector3(-.5,-.8,-.3), s);
+const cam = new ArcRotateCamera('c', +(new URLSearchParams(location.search).get('a') ?? 2.3), 1.2, 6.5, new Vector3(0,.7,0), s);
+const c = await LoadAssetContainerAsync('models/cars/swift.glb', s); c.addAllToScene();
+const meta = await (await fetch('models/cars/cars.json')).json(), w = meta.swift.wheel;
+const wheel = s.getMeshByName('wheel') || s.meshes.find(m => m.parent?.name === 'wheel');
+const W = s.getTransformNodeByName('wheel') || wheel; for (const [x,z,r] of [[w.x,w.front,0],[-w.x,w.front,Math.PI],[w.x,w.rear,0],[-w.x,w.rear,Math.PI]]) { const n = W.clone('w'); n.position.set(x,w.y,z); n.rotation = new Vector3(0,r,0); } W.setEnabled(false); console.log(s.meshes.map(m=>m.name).join(','));
+e.runRenderLoop(() => s.render());
+</script></body></html>
